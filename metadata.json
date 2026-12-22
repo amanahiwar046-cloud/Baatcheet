@@ -1,0 +1,6 @@
+{
+  "name": "BaatCheet",
+  "description": "Offline-first messaging app for sharing texts, compressed photos, and videos without internet, featuring a delivery queue, Wi-Fi Direct discovery, and local storage management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
